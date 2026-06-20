@@ -1,6 +1,6 @@
 {
   "fecha": "2026-06-20T00:00:00Z",
-  "ultimo_commit": "inicial",
+  "ultimo_commit": "92ef889",
   "modulos_completados": [
     "Estructura base: pyproject.toml, .gitignore, LICENSE, .streamlit/config.toml",
     "src/tarifas_co/datos.py: dataclass RangoTarifa (frozen), dataset TARIFAS_2024 con 21 entradas Colombia 2024 (Tecnología 12, Diseño 5, Marketing 3, Consultoría 2 rangos), funciones filtrar_por_categoria, filtrar_por_nivel, categorias()",
@@ -11,7 +11,7 @@
   "ya_existian": [],
   "en_progreso": "",
   "siguiente_paso": "Publicar en Streamlit Community Cloud; añadir más especialidades (legal, contabilidad); integrar TRM en vivo para convertir rangos a USD.",
-  "tests_pasando": 0,
+  "tests_pasando": 22,
   "notas_tecnicas": "pip install -e '.[app,dev]' para instalar deps. streamlit run app.py para lanzar la app. pytest (PYTHONPATH=src) para correr los tests.",
   "pendiente_diseno": [
     "Gráfico de barras horizontales comparando rangos por especialidad",
